@@ -1,0 +1,40 @@
+{
+  "node": "n8n-nodes-agentapigate.agentApiGate",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "AI",
+    "Data & Storage",
+    "Marketing & Content",
+    "Sales"
+  ],
+  "subcategories": {
+    "AI": [
+      "Tools"
+    ]
+  },
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://agentapigate.ai/docs"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://agentapigate.ai/docs"
+      }
+    ]
+  },
+  "alias": [
+    "agentapigate",
+    "web search",
+    "scraper",
+    "markdown",
+    "reddit",
+    "youtube transcript",
+    "crunchbase",
+    "sec edgar",
+    "polymarket",
+    "kalshi"
+  ]
+}
